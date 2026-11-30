@@ -194,7 +194,8 @@
           "settings": {
             "name": "Princess Cut",
             "image": "shopify://shop_images/1.png",
-            "subtitle": ""
+            "subtitle": "",
+            "link": "shopify://collections/princess-cut"
           }
         },
         "cut_HRhPGh": {
@@ -202,7 +203,8 @@
           "settings": {
             "name": "Round Cut",
             "image": "shopify://shop_images/round-cut.webp",
-            "subtitle": ""
+            "subtitle": "",
+            "link": "shopify://collections/round-cut"
           }
         },
         "cut_pear": {
@@ -210,7 +212,8 @@
           "settings": {
             "name": "Pear Cut",
             "image": "shopify://shop_images/pear-cut.webp",
-            "subtitle": ""
+            "subtitle": "",
+            "link": "shopify://collections/pear-cut"
           }
         },
         "cut_marquise": {
@@ -218,7 +221,8 @@
           "settings": {
             "name": "Marquise Cut",
             "image": "shopify://shop_images/marquise-cut.webp",
-            "subtitle": ""
+            "subtitle": "",
+            "link": "shopify://collections/marquise-cut"
           }
         },
         "cut_round": {
@@ -226,7 +230,8 @@
           "settings": {
             "name": "Round Cut",
             "image": "shopify://shop_images/round-cut_6531166d-9834-459d-9dec-469bbacf1945.webp",
-            "subtitle": ""
+            "subtitle": "",
+            "link": "shopify://collections/round-cut"
           }
         },
         "cut_emerald": {
@@ -234,7 +239,8 @@
           "settings": {
             "name": "Emerald Cut",
             "image": "shopify://shop_images/emerald-cut.webp",
-            "subtitle": ""
+            "subtitle": "",
+            "link": "shopify://collections/emerald-cut"
           }
         },
         "cut_heart": {
@@ -242,7 +248,8 @@
           "settings": {
             "name": "Heart Cut",
             "image": "shopify://shop_images/heart-cut.webp",
-            "subtitle": ""
+            "subtitle": "",
+            "link": "shopify://collections/heart-cut"
           }
         }
       },

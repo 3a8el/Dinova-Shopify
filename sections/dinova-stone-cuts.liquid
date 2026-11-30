@@ -55,6 +55,9 @@
           {% endunless %}
           {{ block.shopify_attributes }}
         >
+          {%- if block.settings.link != blank -%}
+            <a class="dinova-cuts__link" href="{{ block.settings.link }}">
+          {%- endif -%}
           <div class="dinova-cuts__image">
             {%- if block.settings.image != blank -%}
               {{
@@ -76,6 +79,9 @@
               <span class="dinova-cuts__subtitle">{{ block.settings.subtitle | escape }}</span>
             {%- endif -%}
           </figcaption>
+          {%- if block.settings.link != blank -%}
+            </a>
+          {%- endif -%}
         </figure>
       {%- endfor -%}
     </div>
@@ -247,6 +253,18 @@
   .dinova-cuts__slide.is-active {
     opacity: 1;
     visibility: visible;
+  }
+
+  /* Optional link around a cut's image and name */
+  .dinova-cuts__link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .dinova-cuts__link:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 4px;
   }
 
   .dinova-cuts__frame,
@@ -565,6 +583,12 @@
           "id": "subtitle",
           "label": "Small line under the name",
           "info": "Optional, for example a short description of the cut."
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Where the image and name go when clicked, for example the cut's collection."
         }
       ]
     }
@@ -573,12 +597,13 @@
     {
       "name": "Dinova stone cuts",
       "blocks": [
-        { "type": "cut", "settings": { "name": "Princess Cut" } },
-        { "type": "cut", "settings": { "name": "Pear Cut" } },
-        { "type": "cut", "settings": { "name": "Marquise Cut" } },
-        { "type": "cut", "settings": { "name": "Round Cut" } },
-        { "type": "cut", "settings": { "name": "Emerald Cut" } },
-        { "type": "cut", "settings": { "name": "Heart Cut" } }
+        { "type": "cut", "settings": { "name": "Princess Cut", "link": "shopify://collections/princess-cut" } },
+        { "type": "cut", "settings": { "name": "Pear Cut", "link": "shopify://collections/pear-cut" } },
+        { "type": "cut", "settings": { "name": "Marquise Cut", "link": "shopify://collections/marquise-cut" } },
+        { "type": "cut", "settings": { "name": "Round Cut", "link": "shopify://collections/round-cut" } },
+        { "type": "cut", "settings": { "name": "Emerald Cut", "link": "shopify://collections/emerald-cut" } },
+        { "type": "cut", "settings": { "name": "Heart Cut", "link": "shopify://collections/heart-cut" } },
+        { "type": "cut", "settings": { "name": "Oval Cut", "link": "shopify://collections/oval-cut" } }
       ]
     }
   ]
